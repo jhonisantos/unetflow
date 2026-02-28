@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --uv-bg: #f5f7fb;
+  --uv-card: #ffffff;
+  --uv-text: #0f172a;
+  --uv-muted: #64748b;
+  --uv-border: #e5e7eb;
+}
+
+html, body { height: 100%; }
+body { background: var(--uv-bg); color: var(--uv-text); }
+
+/* Smooth navigation */
+html { scroll-behavior: smooth; }
+* { transition-property: color, background-color, border-color, opacity; transition-timing-function: ease; transition-duration: 120ms; }
+
+/* Hide scrollbar on mobile nav */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Page transitions */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+main { animation: fadeIn 150ms ease; }
