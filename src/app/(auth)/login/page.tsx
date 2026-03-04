@@ -28,7 +28,7 @@ export default function LoginPage() {
     <Card>
       <CardHeader>
         <div className="text-lg font-extrabold text-slate-800">Unetflow • Login</div>
-        <div className="text-sm text-slate-500">Acesse sua agenda, kanban e indicadores.</div>
+        <div className="text-sm text-slate-500">Acesse sua agenda e indicadores.</div>
       </CardHeader>
       <CardContent>
         <form onSubmit={onSubmit} className="space-y-3">
@@ -54,7 +54,7 @@ export default function LoginPage() {
           </Button>
 
           <div className="text-xs text-slate-500">
-            Crie o Coordenador em <b>Authentication</b> e depois insira o profile no SQL (README).
+            Desenvolvido por <b>Jhoni Cleyton</b>.
           </div>
         </form>
       </CardContent>
